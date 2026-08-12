@@ -1,6 +1,6 @@
 {
     "version": "2.2",
-    "lastUpdate": "2026-08-05T13:00:20.322Z",
+    "lastUpdate": "2026-08-12T09:02:09.565Z",
     "accounts": [
         {
             "id": "728560305",
@@ -122,6 +122,17 @@
             "status": "active",
             "allowedFunctions": [],
             "deviceId": "d9682416272b2b778b3f8445dadc359e"
+        },
+        {
+            "id": "329562615",
+            "username": "KEY-1DAYS-HOANDIEN-VIP",
+            "password": "KEY-SETUP-KEMLEGEND-PREMIUM",
+            "type": "vip",
+            "expiry": "2026-08-13T09:02:09.562Z",
+            "created": "2026-08-12T09:02:09.562Z",
+            "status": "active",
+            "allowedFunctions": [],
+            "deviceId": "f4314e4ded0e4a1037c87b25282f7be5"
         }
     ]
 }
