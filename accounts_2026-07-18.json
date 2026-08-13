@@ -1,6 +1,6 @@
 {
     "version": "2.2",
-    "lastUpdate": "2026-08-12T09:02:09.565Z",
+    "lastUpdate": "2026-08-13T11:09:22.909Z",
     "accounts": [
         {
             "id": "728560305",
@@ -133,6 +133,17 @@
             "status": "active",
             "allowedFunctions": [],
             "deviceId": "f4314e4ded0e4a1037c87b25282f7be5"
+        },
+        {
+            "id": "362907488",
+            "username": "KEY-THUNGHIEM-HUUPHUOC-VIP",
+            "password": "KEY-SETUP-KEMVOTU-VIP",
+            "type": "vip",
+            "expiry": "2026-08-14T11:09:22.907Z",
+            "created": "2026-08-13T11:09:22.907Z",
+            "status": "active",
+            "allowedFunctions": [],
+            "deviceId": "c69569d2c2a25f4481c009db85ef23b5"
         }
     ]
 }
