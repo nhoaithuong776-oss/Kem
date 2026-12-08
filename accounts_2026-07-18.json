@@ -1,18 +1,7 @@
 {
     "version": "2.2",
-    "lastUpdate": "2026-08-13T11:09:22.909Z",
+    "lastUpdate": "2026-12-08T11:34:11.132Z",
     "accounts": [
-        {
-            "id": "728560305",
-            "username": "HUYCUTEO-150",
-            "password": "KEM-LEGEND-150",
-            "type": "vip",
-            "expiry": "2026-08-18T09:48:48.560Z",
-            "created": "2026-07-22T09:48:48.560Z",
-            "status": "active",
-            "allowedFunctions": [],
-            "deviceId": "c22237076c3d7f1e2046b470617c8e5b"
-        },
         {
             "id": "849282343",
             "username": "kemvotu",
@@ -25,125 +14,15 @@
             "deviceId": "77ce9fd044f3f056730e3310b933988b"
         },
         {
-            "id": "635217845",
-            "username": "KEY-1TUAN-ANHTIEN",
-            "password": "KEY-SETUP-KEMLEGEND",
+            "id": "622996481",
+            "username": "KEMLEGEND",
+            "password": "0209",
             "type": "vip",
-            "expiry": "2026-08-02T16:33:55.217Z",
-            "created": "2026-07-26T16:33:55.217Z",
+            "expiry": "forever",
+            "created": "2026-12-08T11:33:42.996Z",
             "status": "active",
             "allowedFunctions": [],
-            "deviceId": "850972304dacd1bb4e92457dcf9b59de"
-        },
-        {
-            "id": "321148725",
-            "username": "KEY-1TUAN-PHUCDANGIU",
-            "password": "KEY-SETUP-KEMLEGEND",
-            "type": "vip",
-            "expiry": "2026-08-03T07:12:01.148Z",
-            "created": "2026-07-27T07:12:01.148Z",
-            "status": "active",
-            "allowedFunctions": [],
-            "deviceId": "d9682416272b2b778b3f8445dadc359e"
-        },
-        {
-            "id": "690892027",
-            "username": "KEY-1TUAN-KHOACUTO",
-            "password": "KEY-SETUP-KEMLEGEND",
-            "type": "vip",
-            "expiry": "2026-08-03T07:18:10.892Z",
-            "created": "2026-07-27T07:18:10.892Z",
-            "status": "active",
-            "allowedFunctions": [],
-            "deviceId": "88cfd5185a8d3ee998216d68bbab9865"
-        },
-        {
-            "id": "078884667",
-            "username": "KEY-5DAYS-MKHANGCUTE-VIP",
-            "password": "KEY-5DAYS-KEMLEGEND-VIP",
-            "type": "vip",
-            "expiry": "2026-08-03T18:17:58.884Z",
-            "created": "2026-07-29T18:17:58.884Z",
-            "status": "active",
-            "allowedFunctions": [],
-            "deviceId": "ef9bbbb36da81a26c6d4b5324acb7f8c"
-        },
-        {
-            "id": "909406643",
-            "username": "KEY-THUNGHIEM-1DAYS-XUANQUI",
-            "password": "KEY-SETUP-KEMLEGEND-VIP",
-            "type": "vip",
-            "expiry": "2026-08-03T08:21:49.406Z",
-            "created": "2026-08-02T08:21:49.406Z",
-            "status": "active",
-            "allowedFunctions": [],
-            "deviceId": "341efbf6685b5bbf9a4969744d62b839"
-        },
-        {
-            "id": "739775913",
-            "username": "KEY-35DAYS-THIENCUTO-VIP",
-            "password": "KEY-SETUP-KEMVOTU-VIP-PRIME",
-            "type": "vip",
-            "expiry": "2026-09-06T14:08:59.775Z",
-            "created": "2026-08-02T14:08:59.775Z",
-            "status": "active",
-            "allowedFunctions": [],
-            "deviceId": "80af433e092b858a4a7f58de49833681"
-        },
-        {
-            "id": "653217882",
-            "username": "KEY-THUNGHIEM-1DAYS-KHANG",
-            "password": "KEY-SETUP-KEMLEGEND-VIP",
-            "type": "vip",
-            "expiry": "2026-08-06T04:37:33.217Z",
-            "created": "2026-08-05T04:37:33.217Z",
-            "status": "active",
-            "allowedFunctions": [],
-            "deviceId": "ebfe11fc613de212f1c8c29a0aeb7028"
-        },
-        {
-            "id": "656528085",
-            "username": "KEY-THUNGHIEM-1DAY-CHUONG",
-            "password": "KEY-SETUP-KEMLEGEND-VIP",
-            "type": "vip",
-            "expiry": "2026-08-06T12:57:36.528Z",
-            "created": "2026-08-05T12:57:36.528Z",
-            "status": "active",
-            "allowedFunctions": [],
-            "deviceId": "341efbf6685b5bbf9a4969744d62b839"
-        },
-        {
-            "id": "820320975",
-            "username": "KEY-THUNGHIEM-1DAYS-THANHDAT",
-            "password": "KEY-SETUP-KEMLEGEND-PRIME",
-            "type": "vip",
-            "expiry": "2026-08-06T13:00:20.320Z",
-            "created": "2026-08-05T13:00:20.320Z",
-            "status": "active",
-            "allowedFunctions": [],
-            "deviceId": "d9682416272b2b778b3f8445dadc359e"
-        },
-        {
-            "id": "329562615",
-            "username": "KEY-1DAYS-HOANDIEN-VIP",
-            "password": "KEY-SETUP-KEMLEGEND-PREMIUM",
-            "type": "vip",
-            "expiry": "2026-08-13T09:02:09.562Z",
-            "created": "2026-08-12T09:02:09.562Z",
-            "status": "active",
-            "allowedFunctions": [],
-            "deviceId": "f4314e4ded0e4a1037c87b25282f7be5"
-        },
-        {
-            "id": "362907488",
-            "username": "KEY-THUNGHIEM-HUUPHUOC-VIP",
-            "password": "KEY-SETUP-KEMVOTU-VIP",
-            "type": "vip",
-            "expiry": "2026-08-14T11:09:22.907Z",
-            "created": "2026-08-13T11:09:22.907Z",
-            "status": "active",
-            "allowedFunctions": [],
-            "deviceId": "c69569d2c2a25f4481c009db85ef23b5"
+            "deviceId": "e953a20475bc138fa00821dce9826848"
         }
     ]
 }
