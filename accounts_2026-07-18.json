@@ -1,6 +1,6 @@
 {
     "version": "2.2",
-    "lastUpdate": "2026-12-08T11:42:15.974Z",
+    "lastUpdate": "2026-12-08T11:46:56.749Z",
     "accounts": [
         {
             "id": "135974994",
@@ -12,6 +12,17 @@
             "status": "active",
             "allowedFunctions": [],
             "deviceId": "1d3c039c425ff4033b7fb89b9d6d08d8"
+        },
+        {
+            "id": "416748547",
+            "username": "KEMLEGEND-FREE-1DAYS",
+            "password": "KEY-1DAYS-THUNGHIEM-KEMLEGDN",
+            "type": "vip",
+            "expiry": "2026-12-09T11:46:56.748Z",
+            "created": "2026-12-08T11:46:56.748Z",
+            "status": "active",
+            "allowedFunctions": [],
+            "deviceId": ""
         }
     ]
 }
