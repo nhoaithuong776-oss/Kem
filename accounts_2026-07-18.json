@@ -1,28 +1,17 @@
 {
     "version": "2.2",
-    "lastUpdate": "2026-12-08T11:34:11.132Z",
+    "lastUpdate": "2026-12-08T11:42:15.974Z",
     "accounts": [
         {
-            "id": "849282343",
-            "username": "kemvotu",
-            "password": "020909",
+            "id": "135974994",
+            "username": "kembasan",
+            "password": "0808",
             "type": "vip",
             "expiry": "forever",
-            "created": "2026-07-25T15:20:49.282Z",
+            "created": "2026-12-08T11:42:15.974Z",
             "status": "active",
             "allowedFunctions": [],
-            "deviceId": "77ce9fd044f3f056730e3310b933988b"
-        },
-        {
-            "id": "622996481",
-            "username": "KEMLEGEND",
-            "password": "0209",
-            "type": "vip",
-            "expiry": "forever",
-            "created": "2026-12-08T11:33:42.996Z",
-            "status": "active",
-            "allowedFunctions": [],
-            "deviceId": "e953a20475bc138fa00821dce9826848"
+            "deviceId": "1d3c039c425ff4033b7fb89b9d6d08d8"
         }
     ]
 }
