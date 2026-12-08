@@ -1,6 +1,6 @@
 {
     "version": "2.2",
-    "lastUpdate": "2026-12-08T11:46:56.749Z",
+    "lastUpdate": "2026-12-08T16:21:26.777Z",
     "accounts": [
         {
             "id": "135974994",
@@ -22,7 +22,18 @@
             "created": "2026-12-08T11:46:56.748Z",
             "status": "active",
             "allowedFunctions": [],
-            "deviceId": ""
+            "deviceId": "b3d0ae904cc8af443567d2d3eae251e8"
+        },
+        {
+            "id": "886776553",
+            "username": "KEY-THANG-KEMLEGEND-30DAYS",
+            "password": "HUYTU-KEY-VIP-KEMLEGEND",
+            "type": "vip",
+            "expiry": "2027-01-07T16:21:26.776Z",
+            "created": "2026-12-08T16:21:26.776Z",
+            "status": "active",
+            "allowedFunctions": [],
+            "deviceId": "d4279330ad443d1988b8a91caceead30"
         }
     ]
 }
