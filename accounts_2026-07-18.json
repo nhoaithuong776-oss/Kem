@@ -1,6 +1,6 @@
 {
     "version": "2.2",
-    "lastUpdate": "2026-12-09T11:57:18.708Z",
+    "lastUpdate": "2026-12-09T12:03:19.797Z",
     "accounts": [
         {
             "id": "135974994",
@@ -69,15 +69,15 @@
             "deviceId": "e953a20475bc138fa00821dce9826848"
         },
         {
-            "id": "438704744",
-            "username": "KEY-VV-KEMLEGEND-VIP",
-            "password": "KEY-VV-VANAN-VIP-KEMLEGEND",
+            "id": "799796516",
+            "username": "KEY-APP-VANAN-VIP",
+            "password": "KEY-APP-VV-KEMLEGEND",
             "type": "vip",
             "expiry": "forever",
-            "created": "2026-12-09T11:57:18.703Z",
+            "created": "2026-12-09T12:03:19.796Z",
             "status": "active",
             "allowedFunctions": [],
-            "deviceId": "23ef6c774cff3cd7b23716f451b0ecf9"
+            "deviceId": "c597dc46b1921e896bdc80ecbc472080"
         }
     ]
 }
