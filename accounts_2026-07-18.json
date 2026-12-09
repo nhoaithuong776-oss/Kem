@@ -1,6 +1,6 @@
 {
     "version": "2.2",
-    "lastUpdate": "2026-12-09T01:47:32.006Z",
+    "lastUpdate": "2026-12-09T03:02:54.204Z",
     "accounts": [
         {
             "id": "135974994",
@@ -45,6 +45,17 @@
             "status": "active",
             "allowedFunctions": [],
             "deviceId": "d846933293d580683f2a8518e6e71791"
+        },
+        {
+            "id": "374200186",
+            "username": "KEMLEGENG",
+            "password": "0808",
+            "type": "vip",
+            "expiry": "forever",
+            "created": "2026-12-09T03:02:54.200Z",
+            "status": "active",
+            "allowedFunctions": [],
+            "deviceId": "e953a20475bc138fa00821dce9826848"
         }
     ]
 }
