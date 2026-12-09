@@ -1,6 +1,6 @@
 {
     "version": "2.2",
-    "lastUpdate": "2026-12-08T16:21:26.777Z",
+    "lastUpdate": "2026-12-09T01:47:32.006Z",
     "accounts": [
         {
             "id": "135974994",
@@ -34,6 +34,17 @@
             "status": "active",
             "allowedFunctions": [],
             "deviceId": "d4279330ad443d1988b8a91caceead30"
+        },
+        {
+            "id": "852005114",
+            "username": "KEY-THANG-30DAYS-KEMLEGEND",
+            "password": "KEY-THANG-VANVUONG-VIP",
+            "type": "vip",
+            "expiry": "2027-01-08T01:47:32.005Z",
+            "created": "2026-12-09T01:47:32.005Z",
+            "status": "active",
+            "allowedFunctions": [],
+            "deviceId": "d846933293d580683f2a8518e6e71791"
         }
     ]
 }
