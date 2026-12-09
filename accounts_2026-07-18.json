@@ -1,6 +1,6 @@
 {
     "version": "2.2",
-    "lastUpdate": "2026-12-09T03:04:36.395Z",
+    "lastUpdate": "2026-12-09T03:07:19.029Z",
     "accounts": [
         {
             "id": "135974994",
@@ -55,7 +55,18 @@
             "created": "2026-12-09T03:04:36.394Z",
             "status": "active",
             "allowedFunctions": [],
-            "deviceId": ""
+            "deviceId": "b3d0ae904cc8af443567d2d3eae251e8"
+        },
+        {
+            "id": "639028881",
+            "username": "cailonque",
+            "password": "12345",
+            "type": "vip",
+            "expiry": "forever",
+            "created": "2026-12-09T03:07:19.028Z",
+            "status": "active",
+            "allowedFunctions": [],
+            "deviceId": "e953a20475bc138fa00821dce9826848"
         }
     ]
 }
