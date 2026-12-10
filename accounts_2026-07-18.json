@@ -1,6 +1,6 @@
 {
     "version": "2.2",
-    "lastUpdate": "2026-12-09T12:03:19.797Z",
+    "lastUpdate": "2026-12-10T00:27:08.458Z",
     "accounts": [
         {
             "id": "135974994",
@@ -78,6 +78,17 @@
             "status": "active",
             "allowedFunctions": [],
             "deviceId": "c597dc46b1921e896bdc80ecbc472080"
+        },
+        {
+            "id": "428456111",
+            "username": "KEY-VV-APP-VANAN-VIP",
+            "password": "KEY-X-WAVE-IOS-META-VIP",
+            "type": "vip",
+            "expiry": "forever",
+            "created": "2026-12-10T00:27:08.456Z",
+            "status": "active",
+            "allowedFunctions": [],
+            "deviceId": "23ef6c774cff3cd7b23716f451b0ecf9"
         }
     ]
 }
