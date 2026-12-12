@@ -1,6 +1,6 @@
 {
     "version": "2.2",
-    "lastUpdate": "2026-12-10T00:27:08.458Z",
+    "lastUpdate": "2026-12-12T14:14:10.006Z",
     "accounts": [
         {
             "id": "135974994",
@@ -89,6 +89,17 @@
             "status": "active",
             "allowedFunctions": [],
             "deviceId": "23ef6c774cff3cd7b23716f451b0ecf9"
+        },
+        {
+            "id": "850001934",
+            "username": "KEY-APP-30DAYS-KEMLEGEND",
+            "password": "KEY-APP-QBAO-VIP",
+            "type": "vip",
+            "expiry": "2027-01-11T14:14:10.001Z",
+            "created": "2026-12-12T14:14:10.001Z",
+            "status": "active",
+            "allowedFunctions": [],
+            "deviceId": "02d7ac9f231a94aa8b2afb83f54acd74"
         }
     ]
 }
