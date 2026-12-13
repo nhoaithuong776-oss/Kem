@@ -1,6 +1,6 @@
 {
     "version": "2.2",
-    "lastUpdate": "2026-12-13T03:51:07.652Z",
+    "lastUpdate": "2026-12-13T12:49:14.984Z",
     "accounts": [
         {
             "id": "135974994",
@@ -111,6 +111,17 @@
             "status": "active",
             "allowedFunctions": [],
             "deviceId": "0f608e00fab42a559c1fc9658c143755"
+        },
+        {
+            "id": "154982584",
+            "username": "KEY-APP-META-HUY-VIP",
+            "password": "KEY-APP-30DAYS-KEMLEGEND-VIP",
+            "type": "vip",
+            "expiry": "2027-01-12T12:49:14.982Z",
+            "created": "2026-12-13T12:49:14.982Z",
+            "status": "active",
+            "allowedFunctions": [],
+            "deviceId": "90536385f65a8ead4bd0599462b7e26b"
         }
     ]
 }
