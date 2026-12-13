@@ -1,6 +1,6 @@
 {
     "version": "2.2",
-    "lastUpdate": "2026-12-13T12:49:14.984Z",
+    "lastUpdate": "2026-12-13T15:56:18.228Z",
     "accounts": [
         {
             "id": "135974994",
@@ -122,6 +122,17 @@
             "status": "active",
             "allowedFunctions": [],
             "deviceId": "90536385f65a8ead4bd0599462b7e26b"
+        },
+        {
+            "id": "378226411",
+            "username": "-KEY-APP-META-NHANNGUYEN-",
+            "password": "-KEY-APP-META-KEMLEGEND-VIP",
+            "type": "vip",
+            "expiry": "2027-01-12T15:56:18.226Z",
+            "created": "2026-12-13T15:56:18.226Z",
+            "status": "active",
+            "allowedFunctions": [],
+            "deviceId": "2afc1bedd5f9fc3347963bcdd33b5a19"
         }
     ]
 }
