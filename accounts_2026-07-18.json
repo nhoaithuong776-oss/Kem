@@ -1,6 +1,6 @@
 {
     "version": "2.2",
-    "lastUpdate": "2026-12-12T14:14:10.006Z",
+    "lastUpdate": "2026-12-13T03:51:07.652Z",
     "accounts": [
         {
             "id": "135974994",
@@ -100,6 +100,17 @@
             "status": "active",
             "allowedFunctions": [],
             "deviceId": "02d7ac9f231a94aa8b2afb83f54acd74"
+        },
+        {
+            "id": "867650375",
+            "username": "KEY-APP-ANLE-VIP-IOS",
+            "password": "KEY-APP-30DAYS-KEMLEGEND-VIP",
+            "type": "vip",
+            "expiry": "2027-01-12T03:51:07.650Z",
+            "created": "2026-12-13T03:51:07.650Z",
+            "status": "active",
+            "allowedFunctions": [],
+            "deviceId": "0f608e00fab42a559c1fc9658c143755"
         }
     ]
 }
