@@ -1,6 +1,6 @@
 {
     "version": "2.2",
-    "lastUpdate": "2026-12-14T05:21:46.612Z",
+    "lastUpdate": "2026-12-14T13:37:52.004Z",
     "accounts": [
         {
             "id": "135974994",
@@ -144,6 +144,17 @@
             "status": "active",
             "allowedFunctions": [],
             "deviceId": "7062b0dff8b4fdce915c203a36250439"
+        },
+        {
+            "id": "472001353",
+            "username": "KEY-APP-GIAPHUC-META-IOS",
+            "password": "KEY-APP-1DAYS-KEMLEGEND-VIP",
+            "type": "vip",
+            "expiry": "2026-12-15T13:37:52.001Z",
+            "created": "2026-12-14T13:37:52.001Z",
+            "status": "active",
+            "allowedFunctions": [],
+            "deviceId": "c22237076c3d7f1e2046b470617c8e5b"
         }
     ]
 }
