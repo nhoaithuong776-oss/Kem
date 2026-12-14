@@ -1,6 +1,6 @@
 {
     "version": "2.2",
-    "lastUpdate": "2026-12-13T15:56:18.228Z",
+    "lastUpdate": "2026-12-14T05:21:46.612Z",
     "accounts": [
         {
             "id": "135974994",
@@ -133,6 +133,17 @@
             "status": "active",
             "allowedFunctions": [],
             "deviceId": "2afc1bedd5f9fc3347963bcdd33b5a19"
+        },
+        {
+            "id": "706610589",
+            "username": "KEY-APP-DAT-META-IOS",
+            "password": "KEY-APP-30DAYS-KEMLEGEND-VIP",
+            "type": "vip",
+            "expiry": "2027-01-13T05:21:46.610Z",
+            "created": "2026-12-14T05:21:46.610Z",
+            "status": "active",
+            "allowedFunctions": [],
+            "deviceId": "7062b0dff8b4fdce915c203a36250439"
         }
     ]
 }
