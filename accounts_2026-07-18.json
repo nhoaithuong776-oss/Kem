@@ -1,6 +1,6 @@
 {
     "version": "2.2",
-    "lastUpdate": "2026-12-15T08:09:59.940Z",
+    "lastUpdate": "2026-12-15T10:12:19.052Z",
     "accounts": [
         {
             "id": "135974994",
@@ -188,6 +188,18 @@
             "status": "active",
             "allowedFunctions": [],
             "deviceId": "e5f8162d1500098adfafaf15ab2cd382"
+        },
+        {
+            "id": "539049045",
+            "username": "KEY-APP-ANHBAO-META-IOS",
+            "password": "KEY-APP-VV-KEMLEGEND-VIP",
+            "type": "vip",
+            "expiry": "forever",
+            "created": "2026-12-15T10:12:19.049Z",
+            "status": "active",
+            "allowedFunctions": [],
+            "deviceId": "54a688a86b9081dd69d568e52724751e"
         }
     ]
 }
+            
