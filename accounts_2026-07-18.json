@@ -1,6 +1,6 @@
 {
     "version": "2.2",
-    "lastUpdate": "2026-12-14T14:43:51.755Z",
+    "lastUpdate": "2026-12-15T08:07:00.758Z",
     "accounts": [
         {
             "id": "135974994",
@@ -166,6 +166,17 @@
             "status": "active",
             "allowedFunctions": [],
             "deviceId": "90536385f65a8ead4bd0599462b7e26b"
+        },
+        {
+            "id": "020754059",
+            "username": "KEY-APP-GIAHUY-META-IOS",
+            "password": "KEY-APP-30DAYS-KEMLEGEND-VIP",
+            "type": "vip",
+            "expiry": "2027-01-14T08:07:00.754Z",
+            "created": "2026-12-15T08:07:00.754Z",
+            "status": "active",
+            "allowedFunctions": [],
+            "deviceId": "fixed_ympvu58od8"
         }
     ]
 }
