@@ -1,6 +1,6 @@
 {
     "version": "2.2",
-    "lastUpdate": "2026-12-15T08:07:00.758Z",
+    "lastUpdate": "2026-12-15T08:09:59.940Z",
     "accounts": [
         {
             "id": "135974994",
@@ -177,6 +177,17 @@
             "status": "active",
             "allowedFunctions": [],
             "deviceId": "fixed_ympvu58od8"
+        },
+        {
+            "id": "199937749",
+            "username": "KEY-APP-TUONGVY-META-IOS",
+            "password": "KEY-APP-30DAYS-KEMLEGEND-VIP",
+            "type": "vip",
+            "expiry": "2027-01-14T08:09:59.937Z",
+            "created": "2026-12-15T08:09:59.937Z",
+            "status": "active",
+            "allowedFunctions": [],
+            "deviceId": "e5f8162d1500098adfafaf15ab2cd382"
         }
     ]
 }
