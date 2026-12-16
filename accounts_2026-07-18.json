@@ -1,6 +1,6 @@
 {
     "version": "2.2",
-    "lastUpdate": "2026-12-15T15:24:47.906Z",
+    "lastUpdate": "2026-12-16T06:04:39.375Z",
     "accounts": [
         {
             "id": "135974994",
@@ -221,6 +221,17 @@
             "status": "active",
             "allowedFunctions": [],
             "deviceId": "ec04475fa496e4043f2e727d9ec842c4"
+        },
+        {
+            "id": "079369094",
+            "username": "KY-APP-PHUONGKHIEM-META-IOS",
+            "password": "KEY-APP-30DAYS-KEMLEGEND-VIP",
+            "type": "vip",
+            "expiry": "2027-01-15T06:04:39.369Z",
+            "created": "2026-12-16T06:04:39.369Z",
+            "status": "active",
+            "allowedFunctions": [],
+            "deviceId": "9476477b028d81cefa5af53690267db4"
         }
     ]
 }
