@@ -1,6 +1,6 @@
 {
     "version": "2.2",
-    "lastUpdate": "2026-12-16T06:55:59.776Z",
+    "lastUpdate": "2026-12-16T07:34:12.051Z",
     "accounts": [
         {
             "id": "135974994",
@@ -251,6 +251,17 @@
             "type": "vip",
             "expiry": "2027-01-15T06:55:59.774Z",
             "created": "2026-12-16T06:55:59.774Z",
+            "status": "active",
+            "allowedFunctions": [],
+            "deviceId": "90536385f65a8ead4bd0599462b7e26b"
+        },
+        {
+            "id": "452046583",
+            "username": "KEY-APP-USER-ANHDUY-IOS",
+            "password": "KEY-APP-7DAYS-KEMLEGEND-VIP",
+            "type": "vip",
+            "expiry": "2026-12-23T07:34:12.046Z",
+            "created": "2026-12-16T07:34:12.046Z",
             "status": "active",
             "allowedFunctions": [],
             "deviceId": "90536385f65a8ead4bd0599462b7e26b"
