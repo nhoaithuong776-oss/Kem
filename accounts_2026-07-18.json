@@ -1,6 +1,6 @@
 {
     "version": "2.2",
-    "lastUpdate": "2026-12-17T08:14:40.564Z",
+    "lastUpdate": "2026-12-17T15:17:04.239Z",
     "accounts": [
         {
             "id": "135974994",
@@ -287,6 +287,17 @@
             "status": "active",
             "allowedFunctions": [],
             "deviceId": "61211f9cce49a90d63234cfb5cc9d1f3"
+        },
+        {
+            "id": "624233001",
+            "username": "KEY-USER-HUUQUI-IOS",
+            "password": "KEY-APP-30DAYS-META-IOS",
+            "type": "vip",
+            "expiry": "2027-01-16T15:17:04.233Z",
+            "created": "2026-12-17T15:17:04.233Z",
+            "status": "active",
+            "allowedFunctions": [],
+            "deviceId": "3b60713a5026809fa77467c79c53745d"
         }
     ]
 }
