@@ -1,6 +1,6 @@
 {
     "version": "2.2",
-    "lastUpdate": "2026-12-16T11:54:15.711Z",
+    "lastUpdate": "2026-12-17T08:14:40.564Z",
     "accounts": [
         {
             "id": "135974994",
@@ -276,6 +276,17 @@
             "status": "active",
             "allowedFunctions": [],
             "deviceId": "5b364082d80906ce2c2408f7b9b02786"
+        },
+        {
+            "id": "280558710",
+            "username": "KEY-APP-USER-DUYKHANH-IOS",
+            "password": "KEY-APP-30DAYS-KEMLEGEND-VIP",
+            "type": "vip",
+            "expiry": "2027-01-16T08:14:40.558Z",
+            "created": "2026-12-17T08:14:40.558Z",
+            "status": "active",
+            "allowedFunctions": [],
+            "deviceId": "61211f9cce49a90d63234cfb5cc9d1f3"
         }
     ]
 }
