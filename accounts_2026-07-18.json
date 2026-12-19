@@ -1,6 +1,6 @@
 {
     "version": "2.2",
-    "lastUpdate": "2026-12-19T09:11:07.934Z",
+    "lastUpdate": "2026-12-19T12:19:46.216Z",
     "accounts": [
         {
             "id": "135974994",
@@ -309,6 +309,17 @@
             "status": "active",
             "allowedFunctions": [],
             "deviceId": "7f42f41ca3ea45db9785fb55b418d55c"
+        },
+        {
+            "id": "786202707",
+            "username": "KEY-APP-DANGCON-IOS",
+            "password": "KEY-APP-30DAYS-META-IOS",
+            "type": "vip",
+            "expiry": "2027-01-18T12:19:46.201Z",
+            "created": "2026-12-19T12:19:46.201Z",
+            "status": "active",
+            "allowedFunctions": [],
+            "deviceId": "1f3e19889431a4b44c8c0aaf91163ffa"
         }
     ]
 }
