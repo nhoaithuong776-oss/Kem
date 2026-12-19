@@ -1,6 +1,6 @@
 {
     "version": "2.2",
-    "lastUpdate": "2026-12-19T12:19:46.216Z",
+    "lastUpdate": "2026-12-19T13:13:12.945Z",
     "accounts": [
         {
             "id": "135974994",
@@ -320,6 +320,17 @@
             "status": "active",
             "allowedFunctions": [],
             "deviceId": "1f3e19889431a4b44c8c0aaf91163ffa"
+        },
+        {
+            "id": "992941782",
+            "username": "KEY-USER-DINHCHAU-IOS",
+            "password": "KEY-APP-VV-META-IOS",
+            "type": "vip",
+            "expiry": "forever",
+            "created": "2026-12-19T13:13:12.941Z",
+            "status": "active",
+            "allowedFunctions": [],
+            "deviceId": "f9344925e0ec7b402a907b3488fd6a27"
         }
     ]
 }
