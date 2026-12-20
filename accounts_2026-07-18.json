@@ -1,6 +1,6 @@
 {
     "version": "2.2",
-    "lastUpdate": "2026-12-20T09:02:15.302Z",
+    "lastUpdate": "2026-12-20T14:56:56.674Z",
     "accounts": [
         {
             "id": "135974994",
@@ -342,6 +342,17 @@
             "status": "active",
             "allowedFunctions": [],
             "deviceId": "a6854f4a3bf79d3484c8c3f2e38c5406"
+        },
+        {
+            "id": "616671114",
+            "username": "KEY-APP-USER-KHOA-IOS",
+            "password": "KEY-APP-30DAYS-META-IOS",
+            "type": "vip",
+            "expiry": "2027-01-19T14:56:56.671Z",
+            "created": "2026-12-20T14:56:56.671Z",
+            "status": "active",
+            "allowedFunctions": [],
+            "deviceId": "40921f84775a0a5213bf574ac0ebb215"
         }
     ]
 }
