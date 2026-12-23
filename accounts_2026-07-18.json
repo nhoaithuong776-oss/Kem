@@ -1,6 +1,6 @@
 {
     "version": "2.2",
-    "lastUpdate": "2026-12-20T14:56:56.674Z",
+    "lastUpdate": "2026-12-23T11:20:18.883Z",
     "accounts": [
         {
             "id": "135974994",
@@ -353,6 +353,17 @@
             "status": "active",
             "allowedFunctions": [],
             "deviceId": "40921f84775a0a5213bf574ac0ebb215"
+        },
+        {
+            "id": "818880038",
+            "username": "KEY-USER-DAT-IOS",
+            "password": "KET-APP-30DAYS-META-IOS",
+            "type": "vip",
+            "expiry": "2027-01-22T11:20:18.880Z",
+            "created": "2026-12-23T11:20:18.880Z",
+            "status": "active",
+            "allowedFunctions": [],
+            "deviceId": "3b60713a5026809fa77467c79c53745d"
         }
     ]
 }
