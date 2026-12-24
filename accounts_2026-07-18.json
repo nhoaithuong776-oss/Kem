@@ -1,6 +1,6 @@
 {
     "version": "2.2",
-    "lastUpdate": "2026-12-24T03:46:27.298Z",
+    "lastUpdate": "2026-12-24T09:13:50.641Z",
     "accounts": [
         {
             "id": "135974994",
@@ -375,6 +375,17 @@
             "status": "active",
             "allowedFunctions": [],
             "deviceId": "1801259c96287cd7577f2bcae0a6eafc"
+        },
+        {
+            "id": "630638468",
+            "username": "KEY-USER-TRIEUVY-IOS",
+            "password": "KEY-APP-1DAYS-META-IOS",
+            "type": "vip",
+            "expiry": "2026-12-25T09:13:50.638Z",
+            "created": "2026-12-24T09:13:50.638Z",
+            "status": "active",
+            "allowedFunctions": [],
+            "deviceId": "b3b01eb88be7649391bb6a454df04a66"
         }
     ]
 }
