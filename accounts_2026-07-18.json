@@ -1,6 +1,6 @@
 {
     "version": "2.2",
-    "lastUpdate": "2026-12-23T11:20:18.883Z",
+    "lastUpdate": "2026-12-24T03:46:27.298Z",
     "accounts": [
         {
             "id": "135974994",
@@ -364,6 +364,17 @@
             "status": "active",
             "allowedFunctions": [],
             "deviceId": "3b60713a5026809fa77467c79c53745d"
+        },
+        {
+            "id": "987279843",
+            "username": "KEY-USER-VALHA-IOS",
+            "password": "KEY-APP-30DAYS-META-IOS",
+            "type": "vip",
+            "expiry": "2027-01-23T03:46:27.279Z",
+            "created": "2026-12-24T03:46:27.279Z",
+            "status": "active",
+            "allowedFunctions": [],
+            "deviceId": "1801259c96287cd7577f2bcae0a6eafc"
         }
     ]
 }
