@@ -1,6 +1,6 @@
 {
     "version": "2.2",
-    "lastUpdate": "2026-12-25T10:40:58.981Z",
+    "lastUpdate": "2026-12-25T12:03:39.378Z",
     "accounts": [
         {
             "id": "135974994",
@@ -430,6 +430,17 @@
             "status": "active",
             "allowedFunctions": [],
             "deviceId": "3b60713a5026809fa77467c79c53745d"
+        },
+        {
+            "id": "219373657",
+            "username": "KEY-APP-USER-HOANGDAT-IOS",
+            "password": "KEY-APP-30DAYS-META-IOS",
+            "type": "vip",
+            "expiry": "2027-01-24T12:03:39.373Z",
+            "created": "2026-12-25T12:03:39.373Z",
+            "status": "active",
+            "allowedFunctions": [],
+            "deviceId": "ebfe11fc613de212f1c8c29a0aeb7028"
         }
     ]
 }
