@@ -1,6 +1,6 @@
 {
     "version": "2.2",
-    "lastUpdate": "2026-12-25T12:29:11.882Z",
+    "lastUpdate": "2026-12-25T15:33:40.080Z",
     "accounts": [
         {
             "id": "135974994",
@@ -463,6 +463,17 @@
             "status": "active",
             "allowedFunctions": [],
             "deviceId": "e3a16903de60db703cf4f36122a0d032"
+        },
+        {
+            "id": "820070843",
+            "username": "KEY-APP-USER-THANG-IOS",
+            "password": "KEY-APP-30DAYS-META-IOS",
+            "type": "vip",
+            "expiry": "2027-01-24T15:33:40.070Z",
+            "created": "2026-12-25T15:33:40.070Z",
+            "status": "active",
+            "allowedFunctions": [],
+            "deviceId": "79e3ad7c4db0a9552f1e66d2974de2d6"
         }
     ]
 }
