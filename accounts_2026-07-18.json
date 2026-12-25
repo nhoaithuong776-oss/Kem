@@ -1,6 +1,6 @@
 {
     "version": "2.2",
-    "lastUpdate": "2026-12-25T10:39:14.195Z",
+    "lastUpdate": "2026-12-25T10:40:58.981Z",
     "accounts": [
         {
             "id": "135974994",
@@ -12,17 +12,6 @@
             "status": "active",
             "allowedFunctions": [],
             "deviceId": "1d3c039c425ff4033b7fb89b9d6d08d8"
-        },
-        {
-            "id": "416748547",
-            "username": "KEMLEGEND-FREE-1DAYS",
-            "password": "KEY-1DAYS-THUNGHIEM-KEMLEGDN",
-            "type": "vip",
-            "expiry": "2026-12-09T11:46:56.748Z",
-            "created": "2026-12-08T11:46:56.748Z",
-            "status": "active",
-            "allowedFunctions": [],
-            "deviceId": "b3d0ae904cc8af443567d2d3eae251e8"
         },
         {
             "id": "886776553",
@@ -430,6 +419,17 @@
             "status": "active",
             "allowedFunctions": [],
             "deviceId": "bdc7a784e0e7b030cb9021debab45470"
+        },
+        {
+            "id": "258978943",
+            "username": "KEY-APP-USER-DAT-IOS",
+            "password": "KEY-APP-VV-META-IOS",
+            "type": "vip",
+            "expiry": "forever",
+            "created": "2026-12-25T10:40:58.978Z",
+            "status": "active",
+            "allowedFunctions": [],
+            "deviceId": "3b60713a5026809fa77467c79c53745d"
         }
     ]
 }
