@@ -1,6 +1,6 @@
 {
     "version": "2.2",
-    "lastUpdate": "2026-12-25T12:06:45.015Z",
+    "lastUpdate": "2026-12-25T12:29:11.882Z",
     "accounts": [
         {
             "id": "135974994",
@@ -452,6 +452,17 @@
             "status": "active",
             "allowedFunctions": [],
             "deviceId": "3b60713a5026809fa77467c79c53745d"
+        },
+        {
+            "id": "751878502",
+            "username": "KEY-APP-USER-TRONGKHANG-IOS",
+            "password": "KEY-APP-30DAYS-META-IOS",
+            "type": "vip",
+            "expiry": "2027-01-24T12:29:11.878Z",
+            "created": "2026-12-25T12:29:11.878Z",
+            "status": "active",
+            "allowedFunctions": [],
+            "deviceId": "e3a16903de60db703cf4f36122a0d032"
         }
     ]
 }
