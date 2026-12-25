@@ -1,6 +1,6 @@
 {
     "version": "2.2",
-    "lastUpdate": "2026-12-25T10:19:43.429Z",
+    "lastUpdate": "2026-12-25T10:39:14.195Z",
     "accounts": [
         {
             "id": "135974994",
@@ -419,6 +419,17 @@
             "status": "active",
             "allowedFunctions": [],
             "deviceId": "d846933293d580683f2a8518e6e71791"
+        },
+        {
+            "id": "154191830",
+            "username": "KEY-APP-USER-PHONG-IOS",
+            "password": "KEY-APP-VV-META-IOS",
+            "type": "vip",
+            "expiry": "forever",
+            "created": "2026-12-25T10:39:14.191Z",
+            "status": "active",
+            "allowedFunctions": [],
+            "deviceId": "bdc7a784e0e7b030cb9021debab45470"
         }
     ]
 }
