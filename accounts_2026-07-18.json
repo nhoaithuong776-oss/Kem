@@ -1,6 +1,6 @@
 {
     "version": "2.2",
-    "lastUpdate": "2026-12-25T08:39:35.369Z",
+    "lastUpdate": "2026-12-25T10:19:43.429Z",
     "accounts": [
         {
             "id": "135974994",
@@ -408,6 +408,17 @@
             "status": "active",
             "allowedFunctions": [],
             "deviceId": "df28c9bf129810f872b47819dcc2f8c6"
+        },
+        {
+            "id": "983425964",
+            "username": "KEY-APP-USER-VUONG-IOS",
+            "password": "KEY-APP-VV-META-IOS",
+            "type": "vip",
+            "expiry": "forever",
+            "created": "2026-12-25T10:19:43.425Z",
+            "status": "active",
+            "allowedFunctions": [],
+            "deviceId": "d846933293d580683f2a8518e6e71791"
         }
     ]
 }
