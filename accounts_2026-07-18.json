@@ -1,6 +1,6 @@
 {
     "version": "2.2",
-    "lastUpdate": "2026-12-25T15:33:40.080Z",
+    "lastUpdate": "2026-12-26T06:29:59.862Z",
     "accounts": [
         {
             "id": "135974994",
@@ -474,6 +474,17 @@
             "status": "active",
             "allowedFunctions": [],
             "deviceId": "79e3ad7c4db0a9552f1e66d2974de2d6"
+        },
+        {
+            "id": "599857896",
+            "username": "KEY-APP-USER-KHIEM-IOS",
+            "password": "KEY-APP-30DAYS-META-IOS",
+            "type": "vip",
+            "expiry": "2027-01-25T06:29:59.857Z",
+            "created": "2026-12-26T06:29:59.857Z",
+            "status": "active",
+            "allowedFunctions": [],
+            "deviceId": "3b60713a5026809fa77467c79c53745d"
         }
     ]
 }
