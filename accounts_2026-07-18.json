@@ -1,6 +1,6 @@
 {
     "version": "2.2",
-    "lastUpdate": "2026-12-26T15:22:39.236Z",
+    "lastUpdate": "2026-12-26T15:24:09.045Z",
     "accounts": [
         {
             "id": "135974994",
@@ -518,6 +518,17 @@
             "status": "active",
             "allowedFunctions": [],
             "deviceId": "569970b87111699280c3a691b0e5ce92"
+        },
+        {
+            "id": "649041682",
+            "username": "KEY-USER-TRIEZ-IOS",
+            "password": "KEY-APP-30DAYS-META-IOS",
+            "type": "vip",
+            "expiry": "2027-01-25T15:24:09.041Z",
+            "created": "2026-12-26T15:24:09.041Z",
+            "status": "active",
+            "allowedFunctions": [],
+            "deviceId": "23b3e0b31d67ad6b442883cdd171439f"
         }
     ]
 }
