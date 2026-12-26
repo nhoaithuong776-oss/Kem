@@ -1,6 +1,6 @@
 {
     "version": "2.2",
-    "lastUpdate": "2026-12-26T15:33:38.715Z",
+    "lastUpdate": "2026-12-26T15:40:27.532Z",
     "accounts": [
         {
             "id": "135974994",
@@ -540,6 +540,17 @@
             "status": "active",
             "allowedFunctions": [],
             "deviceId": "b6eb9ea66352403903a1992b6ffaaca4"
+        },
+        {
+            "id": "627527924",
+            "username": "KEY-USER-THAITAI-IOS",
+            "password": "KEY-APP-1DAYS-META-IOS",
+            "type": "vip",
+            "expiry": "2026-12-27T15:40:27.527Z",
+            "created": "2026-12-26T15:40:27.527Z",
+            "status": "active",
+            "allowedFunctions": [],
+            "deviceId": "569970b87111699280c3a691b0e5ce92"
         }
     ]
 }
