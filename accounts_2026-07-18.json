@@ -1,6 +1,6 @@
 {
     "version": "2.2",
-    "lastUpdate": "2026-12-26T07:23:27.792Z",
+    "lastUpdate": "2026-12-26T08:05:55.334Z",
     "accounts": [
         {
             "id": "135974994",
@@ -507,6 +507,17 @@
             "status": "active",
             "allowedFunctions": [],
             "deviceId": "cc3f54dc65a97f40f7e17cbb46f4b887"
+        },
+        {
+            "id": "355330282",
+            "username": "KEY-USER-KHACHAO-IOS",
+            "password": "KEY-APP-30DAYS-META-IOS",
+            "type": "vip",
+            "expiry": "2027-01-25T08:05:55.330Z",
+            "created": "2026-12-26T08:05:55.330Z",
+            "status": "active",
+            "allowedFunctions": [],
+            "deviceId": "5b7bf7ce93d94b7c34aaad6369c032c3"
         }
     ]
 }
