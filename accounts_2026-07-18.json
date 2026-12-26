@@ -1,6 +1,6 @@
 {
     "version": "2.2",
-    "lastUpdate": "2026-12-26T14:57:36.942Z",
+    "lastUpdate": "2026-12-26T15:22:39.236Z",
     "accounts": [
         {
             "id": "135974994",
@@ -366,17 +366,6 @@
             "deviceId": "1801259c96287cd7577f2bcae0a6eafc"
         },
         {
-            "id": "630638468",
-            "username": "KEY-USER-TRIEUVY-IOS",
-            "password": "KEY-APP-1DAYS-META-IOS",
-            "type": "vip",
-            "expiry": "2026-12-25T09:13:50.638Z",
-            "created": "2026-12-24T09:13:50.638Z",
-            "status": "active",
-            "allowedFunctions": [],
-            "deviceId": "b3b01eb88be7649391bb6a454df04a66"
-        },
-        {
             "id": "247964337",
             "username": "KEY-USER-VIP-IOS",
             "password": "KEY-APP-30DAYS-META-IOS",
@@ -520,12 +509,12 @@
             "deviceId": "5b7bf7ce93d94b7c34aaad6369c032c3"
         },
         {
-            "id": "056939875",
+            "id": "559232508",
             "username": "KEY-USER-TIENDUNG-IOS",
             "password": "KEY-APP-1DAYS-META-IOS",
             "type": "vip",
-            "expiry": "2026-12-27T14:57:36.939Z",
-            "created": "2026-12-26T14:57:36.939Z",
+            "expiry": "2026-12-27T15:22:39.232Z",
+            "created": "2026-12-26T15:22:39.232Z",
             "status": "active",
             "allowedFunctions": [],
             "deviceId": "569970b87111699280c3a691b0e5ce92"
