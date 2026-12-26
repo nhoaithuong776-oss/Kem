@@ -1,6 +1,6 @@
 {
     "version": "2.2",
-    "lastUpdate": "2026-12-26T06:29:59.862Z",
+    "lastUpdate": "2026-12-26T06:37:47.525Z",
     "accounts": [
         {
             "id": "135974994",
@@ -485,6 +485,17 @@
             "status": "active",
             "allowedFunctions": [],
             "deviceId": "3b60713a5026809fa77467c79c53745d"
+        },
+        {
+            "id": "067520285",
+            "username": "KEY-USER-LY-IOS",
+            "password": "KEY-APP-30DAYS-META-IOS",
+            "type": "vip",
+            "expiry": "2027-01-25T06:37:47.520Z",
+            "created": "2026-12-26T06:37:47.520Z",
+            "status": "active",
+            "allowedFunctions": [],
+            "deviceId": "de0a62937a7f8a7c73c03ed7d10f8330"
         }
     ]
 }
