@@ -1,6 +1,6 @@
 {
     "version": "2.2",
-    "lastUpdate": "2026-12-26T15:40:27.532Z",
+    "lastUpdate": "2026-12-27T00:34:09.016Z",
     "accounts": [
         {
             "id": "135974994",
@@ -34,17 +34,6 @@
             "status": "active",
             "allowedFunctions": [],
             "deviceId": "d846933293d580683f2a8518e6e71791"
-        },
-        {
-            "id": "476394943",
-            "username": "KEMCUTE",
-            "password": "0909",
-            "type": "vip",
-            "expiry": "forever",
-            "created": "2026-12-09T03:04:36.394Z",
-            "status": "active",
-            "allowedFunctions": [],
-            "deviceId": "b3d0ae904cc8af443567d2d3eae251e8"
         },
         {
             "id": "639028881",
@@ -133,17 +122,6 @@
             "status": "active",
             "allowedFunctions": [],
             "deviceId": "7062b0dff8b4fdce915c203a36250439"
-        },
-        {
-            "id": "472001353",
-            "username": "KEY-APP-GIAPHUC-META-IOS",
-            "password": "KEY-APP-1DAYS-KEMLEGEND-VIP",
-            "type": "vip",
-            "expiry": "2026-12-15T13:37:52.001Z",
-            "created": "2026-12-14T13:37:52.001Z",
-            "status": "active",
-            "allowedFunctions": [],
-            "deviceId": "c22237076c3d7f1e2046b470617c8e5b"
         },
         {
             "id": "431747983",
@@ -551,6 +529,17 @@
             "status": "active",
             "allowedFunctions": [],
             "deviceId": "569970b87111699280c3a691b0e5ce92"
+        },
+        {
+            "id": "649011299",
+            "username": "KEY-USER-PHUOCTHINH-IOS",
+            "password": "KEY-APP-30DAYS-META-105",
+            "type": "vip",
+            "expiry": "2027-01-26T00:34:09.011Z",
+            "created": "2026-12-27T00:34:09.011Z",
+            "status": "active",
+            "allowedFunctions": [],
+            "deviceId": "c521eb814c47ee24b4a63ba77f047e56"
         }
     ]
 }
