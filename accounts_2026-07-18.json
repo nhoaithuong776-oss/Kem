@@ -1,6 +1,6 @@
 {
     "version": "2.2",
-    "lastUpdate": "2026-12-27T11:58:10.708Z",
+    "lastUpdate": "2026-12-27T16:05:01.256Z",
     "accounts": [
         {
             "id": "135974994",
@@ -573,6 +573,17 @@
             "status": "active",
             "allowedFunctions": [],
             "deviceId": "9476477b028d81cefa5af53690267db4"
+        },
+        {
+            "id": "501249503",
+            "username": "KEY-USER-MANHCAM-IOS",
+            "password": "KEY-APP-30DAYS-META-107",
+            "type": "vip",
+            "expiry": "2027-01-26T16:05:01.249Z",
+            "created": "2026-12-27T16:05:01.249Z",
+            "status": "active",
+            "allowedFunctions": [],
+            "deviceId": "90536385f65a8ead4bd0599462b7e26b"
         }
     ]
 }
