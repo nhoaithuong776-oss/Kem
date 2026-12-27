@@ -1,6 +1,6 @@
 {
     "version": "2.2",
-    "lastUpdate": "2026-12-27T10:22:39.135Z",
+    "lastUpdate": "2026-12-27T11:58:10.708Z",
     "accounts": [
         {
             "id": "135974994",
@@ -559,6 +559,17 @@
             "type": "vip",
             "expiry": "2027-01-26T10:22:39.128Z",
             "created": "2026-12-27T10:22:39.128Z",
+            "status": "active",
+            "allowedFunctions": [],
+            "deviceId": "9476477b028d81cefa5af53690267db4"
+        },
+        {
+            "id": "690700986",
+            "username": "KEY-USER-HUUTHINH-IOS",
+            "password": "KEY-APP-VV-WAVE-IOS",
+            "type": "vip",
+            "expiry": "forever",
+            "created": "2026-12-27T11:58:10.700Z",
             "status": "active",
             "allowedFunctions": [],
             "deviceId": "9476477b028d81cefa5af53690267db4"
