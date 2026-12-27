@@ -1,6 +1,6 @@
 {
     "version": "2.2",
-    "lastUpdate": "2026-12-27T00:35:41.311Z",
+    "lastUpdate": "2026-12-27T10:22:39.135Z",
     "accounts": [
         {
             "id": "135974994",
@@ -551,6 +551,17 @@
             "status": "active",
             "allowedFunctions": [],
             "deviceId": "402c99a4a01ea01be01293983efa1e04"
+        },
+        {
+            "id": "959128980",
+            "username": "KEY-USER-HUUTHING-IOS",
+            "password": "KEY-30DAYS-WAVE-IOS",
+            "type": "vip",
+            "expiry": "2027-01-26T10:22:39.128Z",
+            "created": "2026-12-27T10:22:39.128Z",
+            "status": "active",
+            "allowedFunctions": [],
+            "deviceId": "9476477b028d81cefa5af53690267db4"
         }
     ]
 }
