@@ -1,6 +1,6 @@
 {
     "version": "2.2",
-    "lastUpdate": "2026-12-27T16:05:01.256Z",
+    "lastUpdate": "2026-12-28T05:47:00.779Z",
     "accounts": [
         {
             "id": "135974994",
@@ -564,17 +564,6 @@
             "deviceId": "9476477b028d81cefa5af53690267db4"
         },
         {
-            "id": "690700986",
-            "username": "KEY-USER-HUUTHINH-IOS",
-            "password": "KEY-APP-VV-WAVE-IOS",
-            "type": "vip",
-            "expiry": "forever",
-            "created": "2026-12-27T11:58:10.700Z",
-            "status": "active",
-            "allowedFunctions": [],
-            "deviceId": "9476477b028d81cefa5af53690267db4"
-        },
-        {
             "id": "501249503",
             "username": "KEY-USER-MANHCAM-IOS",
             "password": "KEY-APP-30DAYS-META-107",
@@ -584,6 +573,17 @@
             "status": "active",
             "allowedFunctions": [],
             "deviceId": "90536385f65a8ead4bd0599462b7e26b"
+        },
+        {
+            "id": "820774078",
+            "username": "KEY-USER-HUUTHINH-IOS",
+            "password": "KEY-APP-VV-META-108",
+            "type": "vip",
+            "expiry": "forever",
+            "created": "2026-12-28T05:47:00.774Z",
+            "status": "active",
+            "allowedFunctions": [],
+            "deviceId": "9476477b028d81cefa5af53690267db4"
         }
     ]
 }
