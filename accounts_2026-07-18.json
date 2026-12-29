@@ -1,6 +1,6 @@
 {
     "version": "2.2",
-    "lastUpdate": "2026-12-28T05:47:00.779Z",
+    "lastUpdate": "2026-12-29T03:11:47.857Z",
     "accounts": [
         {
             "id": "135974994",
@@ -584,6 +584,17 @@
             "status": "active",
             "allowedFunctions": [],
             "deviceId": "9476477b028d81cefa5af53690267db4"
+        },
+        {
+            "id": "907851837",
+            "username": "KEY-USER-THANHTUNG-IOS",
+            "password": "KEY-APP-30DAYS-META-108",
+            "type": "vip",
+            "expiry": "2027-01-28T03:11:47.851Z",
+            "created": "2026-12-29T03:11:47.851Z",
+            "status": "active",
+            "allowedFunctions": [],
+            "deviceId": "bccb1e38524b776391083aaae00b9671"
         }
     ]
 }
