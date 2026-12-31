@@ -1,6 +1,6 @@
 {
     "version": "2.2",
-    "lastUpdate": "2026-12-30T13:36:48.824Z",
+    "lastUpdate": "2026-12-31T09:11:49.256Z",
     "accounts": [
         {
             "id": "135974994",
@@ -218,17 +218,6 @@
             "type": "vip",
             "expiry": "2027-01-15T06:55:59.774Z",
             "created": "2026-12-16T06:55:59.774Z",
-            "status": "active",
-            "allowedFunctions": [],
-            "deviceId": "90536385f65a8ead4bd0599462b7e26b"
-        },
-        {
-            "id": "452046583",
-            "username": "KEY-APP-USER-ANHDUY-IOS",
-            "password": "KEY-APP-7DAYS-KEMLEGEND-VIP",
-            "type": "vip",
-            "expiry": "2026-12-23T07:34:12.046Z",
-            "created": "2026-12-16T07:34:12.046Z",
             "status": "active",
             "allowedFunctions": [],
             "deviceId": "90536385f65a8ead4bd0599462b7e26b"
@@ -520,17 +509,6 @@
             "deviceId": "b6eb9ea66352403903a1992b6ffaaca4"
         },
         {
-            "id": "627527924",
-            "username": "KEY-USER-THAITAI-IOS",
-            "password": "KEY-APP-1DAYS-META-IOS",
-            "type": "vip",
-            "expiry": "2026-12-27T15:40:27.527Z",
-            "created": "2026-12-26T15:40:27.527Z",
-            "status": "active",
-            "allowedFunctions": [],
-            "deviceId": "569970b87111699280c3a691b0e5ce92"
-        },
-        {
             "id": "649011299",
             "username": "KEY-USER-PHUOCTHINH-IOS",
             "password": "KEY-APP-30DAYS-META-105",
@@ -603,6 +581,17 @@
             "type": "vip",
             "expiry": "2026-12-31T13:36:48.817Z",
             "created": "2026-12-30T13:36:48.817Z",
+            "status": "active",
+            "allowedFunctions": [],
+            "deviceId": "97b887ceef5e12a60fee1776b1de20f7"
+        },
+        {
+            "id": "298451748",
+            "username": "KEY-APP-XUANTRUONG-IOS",
+            "password": "KEY-APP-VV-META-110",
+            "type": "vip",
+            "expiry": "forever",
+            "created": "2026-12-31T09:11:38.451Z",
             "status": "active",
             "allowedFunctions": [],
             "deviceId": "97b887ceef5e12a60fee1776b1de20f7"
