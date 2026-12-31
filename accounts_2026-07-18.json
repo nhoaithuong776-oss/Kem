@@ -1,6 +1,6 @@
 {
     "version": "2.2",
-    "lastUpdate": "2026-12-31T09:36:01.130Z",
+    "lastUpdate": "2026-12-31T10:29:16.443Z",
     "accounts": [
         {
             "id": "135974994",
@@ -584,6 +584,17 @@
             "status": "active",
             "allowedFunctions": [],
             "deviceId": "97b887ceef5e12a60fee1776b1de20f7"
+        },
+        {
+            "id": "956438561",
+            "username": "KEY-USER-VIETBACH-IOS",
+            "password": "KEY-APP-VV-META-111",
+            "type": "vip",
+            "expiry": "forever",
+            "created": "2026-12-31T10:29:16.438Z",
+            "status": "active",
+            "allowedFunctions": [],
+            "deviceId": "513be4e8fefffc5fcc132e29e785f3a4"
         }
     ]
 }
