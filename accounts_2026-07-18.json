@@ -1,6 +1,6 @@
 {
     "version": "2.2",
-    "lastUpdate": "2026-12-31T09:11:49.256Z",
+    "lastUpdate": "2026-12-31T09:36:01.130Z",
     "accounts": [
         {
             "id": "135974994",
@@ -575,23 +575,12 @@
             "deviceId": "bccb1e38524b776391083aaae00b9671"
         },
         {
-            "id": "808817610",
+            "id": "761126548",
             "username": "KEY-USER-XUANTRUONG-IOS",
-            "password": "KEY-APP-1DAYS-META-109",
-            "type": "vip",
-            "expiry": "2026-12-31T13:36:48.817Z",
-            "created": "2026-12-30T13:36:48.817Z",
-            "status": "active",
-            "allowedFunctions": [],
-            "deviceId": "97b887ceef5e12a60fee1776b1de20f7"
-        },
-        {
-            "id": "298451748",
-            "username": "KEY-APP-XUANTRUONG-IOS",
             "password": "KEY-APP-VV-META-110",
             "type": "vip",
             "expiry": "forever",
-            "created": "2026-12-31T09:11:38.451Z",
+            "created": "2026-12-31T09:36:01.126Z",
             "status": "active",
             "allowedFunctions": [],
             "deviceId": "97b887ceef5e12a60fee1776b1de20f7"
